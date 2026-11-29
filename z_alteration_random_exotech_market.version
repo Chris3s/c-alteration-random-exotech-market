@@ -1,0 +1,11 @@
+{
+    "masterVersionFile": "https://raw.githubusercontent.com/Chris3s/c-alteration-random-exotech-market/main/z_alteration_random_exotech_market.version",
+    "modName": "z_RAT alteration random exotech market",
+    "modThreadId": 0,
+    "modVersion": {
+        "major": 0,
+        "minor": 1,
+        "patch": 0
+    },
+    "directDownloadURL": "https://github.com/Chris3s/c-alteration-random-exotech-market/releases/download/v0.1.0/z_RAT-alteration-random-exotech-market-0.1.0.zip"
+}

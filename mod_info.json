@@ -1,0 +1,19 @@
+{
+    "id": "z_alteration_random_exotech_market",
+    "name": "z_RAT alteration random exotech market",
+    "version": "0.1.0",
+    "author": "Chrises",
+    "description": "Expands Exotech's hardcoded alterations with a randomized tag pool.",
+    "gameVersion": "0.98.5a-RC9",
+    "jars": ["jars/RATalterationRandomExotechMarket.jar"],
+    "dependencies": [
+        {
+            "id": "assortment_of_things",
+            "name": "Random Assortment of Things"
+        },
+        {
+            "id": "lw_lazylib",
+            "name": "LazyLib"
+        }
+    ]
+}
